@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# API 密钥，绝不上传
+.streamlit/secrets.toml
+.streamlit/secrets.toml.save
+
+# 用户数据，保护隐私
+user_data/
+
+# 向量数据库（本地生成，体积大）
+chroma_db/
+
+# 字体文件（体积大，可由用户自行下载）
+*.ttf
+*.otf
